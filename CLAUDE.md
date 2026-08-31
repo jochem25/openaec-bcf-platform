@@ -71,6 +71,6 @@ sqlx migrate run --source migrations
 
 ## Orchestrator
 
-Bij sessie START → lees `X:\10_3BM_bouwkunde\50_Claude-Code-Projects\lessons_learned_global.md`
-Bij sessie EINDE → schrijf `C:\Users\JochemK\.claude\orchestrator\sessions\bcf-platform_latest.md`
-**Registry:** `C:\Users\JochemK\.claude\orchestrator\project-registry.json`
+Bij sessie START → lees `D:\dev\shared\lessons_learned_global.md`
+Bij sessie EINDE → schrijf `C:\Users\JoKo\.claude\orchestrator\sessions\bcf-platform_latest.md`
+**Registry:** `C:\Users\JoKo\.claude\orchestrator\project-registry.json`
